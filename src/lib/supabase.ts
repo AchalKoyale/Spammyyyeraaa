@@ -2,8 +2,8 @@ import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
 // Retrieve credentials from environment or saved user settings
 export const getSupabaseConfig = () => {
-  const envUrl = import.meta.env.VITE_SUPABASE_URL || '';
-  const envKey = import.meta.env.VITE_SUPABASE_ANON_KEY || '';
+  const envUrl = import.meta.env.VITE_SUPABASE_URL || 'https://jgzbchsezuaxyzyswhos.supabase.co';
+  const envKey = import.meta.env.VITE_SUPABASE_ANON_KEY || 'sb_publishable_-oAR1ZxFhSDtIDioS_cCCg_yhgcTfT7';
   const localUrl = localStorage.getItem('SPAMMYERA_SUPABASE_URL') || '';
   const localKey = localStorage.getItem('SPAMMYERA_SUPABASE_KEY') || '';
 
